@@ -1,0 +1,15 @@
+{
+  "name": "hacker-bot",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": { "start": "node index.js" },
+  "dependencies": {
+    "@whiskeysockets/baileys": "latest",
+    "@hapi/boom": "latest",
+    "pino": "latest",
+    "qrcode-terminal": "latest",
+    "yt-search": "latest",
+    "@distube/ytdl-core": "latest",
+    "axios": "latest"
+  }
+}
